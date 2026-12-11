@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -58,7 +58,10 @@
     <Compile Include="ConvexHull\IncrementalTest.cs" />
     <Compile Include="ConvexHull\JarvisMarchTest.cs" />
     <Compile Include="ConvexHull\QuickHullTest.cs" />
+    <Compile Include="PolygonTriangulation\MonotonePartitioningTest.cs" />
+    <Compile Include="PolygonTriangulation\SubtractingEarsTest.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SegmentIntersection\SweepLineTest.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\CGAlgorithms\CGAlgorithms.csproj">
